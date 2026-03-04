@@ -1,2 +1,2 @@
 # vue-crud-shopping-list
-cru shopping list app with vue.js
+crud shopping list app with vue.js
